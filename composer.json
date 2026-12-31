@@ -1,0 +1,5 @@
+{
+  "name": "pawpath/pet-health-records",
+  "description": "Pet health records and treatment follow-up PWA",
+  "require": {"google/apiclient": "^2.18"}
+}
